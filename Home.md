@@ -1,6 +1,6 @@
 To do lists
 * Parsing
 * Execution
-* * sdfdsf
+ * sdfdsf
 * Env Handling
 * [Errors to handle](https://github.com/pckabeer/minishell/wiki/Erros-to-handle)
